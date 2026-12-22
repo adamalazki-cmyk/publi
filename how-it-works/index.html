@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How a heat pump works | UK Heat Pump Map</title>
+<meta name="description" content="Explore a water-to-water heat pump in 3D. Follow the refrigerant, inspect the vapour compression cycle and see how temperature lift affects heating COP.">
+<meta name="theme-color" content="#171b1e"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/shared.css"><link rel="stylesheet" href="./cycle.css">
+<link rel="canonical" href="https://www.ukheatpumpmap.com/how-it-works/"></head><body class="cycle">
+<header><a href="/" class="brand">UK Heat Pump Map<small>HEAT NETWORKS &amp; INDUSTRY</small></a><a class="contrib" href="/contribute.html">Contribute</a></header>
+<nav class="site-nav" aria-label="UK Heat Pump Map sections"><div class="site-links"><a class="site-link" href="/">Map</a><a class="site-link" href="/?view=list">Projects</a><a class="site-link long" href="/intelligence/">Industry Intelligence</a><a class="site-link learn" href="/how-it-works/" aria-current="page">How it works</a></div><a class="site-action" href="/contribute.html">Contribute</a><a class="site-action" href="/about.html">About</a><a class="site-action" href="/contact.html">Contact</a></nav>
+<aside aria-label="Cycle walkthrough">
+<section id="overview">
+<h1>How a heat pump works</h1>
+<p>A heat pump uses electricity to move heat from a cooler source into a warmer heating network. Follow the refrigerant around the loop.</p>
+<h2>Vapour compression cycle</h2><div id="chapters"></div>
+<button id="balance"></button>
+<button id="start" class="primary">Start walkthrough</button>
+</section>
+<section id="lesson" hidden>
+<div class="backline"><button id="back">All stages</button><span id="step"></span></div>
+<div id="reading" aria-live="polite"></div>
+<div class="paging"><button id="prev">Previous</button><button id="next" class="primary">Next stage</button></div>
+</section>
+</aside>
+<main id="stage">
+<div class="tooltop"><div class="segment"><button id="model" aria-pressed="true">3D model</button><button id="fluid" aria-pressed="false">Refrigerant</button><button id="diagram" aria-pressed="false">p–h diagram</button></div>
+<div class="options"><button id="labels" aria-pressed="true" title="Toggle component labels" aria-label="Component labels"><span>Labels</span></button><button id="full" title="Expand viewer" aria-label="Expand viewer"></button></div></div>
+<div id="world" tabindex="0" role="group" aria-label="3D water-to-water heat pump. Drag or use arrow keys to orbit, pinch or use plus and minus to zoom, Home to reset.">
+<canvas id="solid"></canvas><canvas id="flow"></canvas><canvas id="lines"></canvas><div id="pins"></div><div id="details"></div>
+</div>
+<div id="scope" hidden>
+<div class="plotHead"><h2 id="inside"></h2><span id="duty"></span></div>
+
+<canvas id="macro" role="img"></canvas>
+<div id="exchange"></div><div id="ends"></div><div id="switches" aria-label="Choose a component"></div>
+</div>
+<div id="plot" hidden><div class="plotHead"><h2>Pressure–enthalpy diagram</h2><span>R290 · illustrative cycle</span></div><canvas id="chart" role="img" aria-label="Log pressure against specific enthalpy for propane. Select a labelled process to inspect its inlet and outlet."></canvas><div id="points"></div>
+<div id="conditions"><label for="temp">Condensing temperature</label><select id="temp"><option>45 °C</option><option selected>60 °C</option><option>75 °C</option></select><strong id="cop"></strong></div></div>
+<div id="legend"><span>Low-pressure R290</span><span>High-pressure R290</span><span>Source water</span><span>Network water</span></div>
+<div id="foot"><div class="tools"><button id="play"></button><button id="speed" aria-label="Change animation speed">1×</button></div>
+<button id="profile" aria-pressed="false" hidden>Temperature profile</button><div id="hint">Drag to rotate · Scroll to zoom</div>
+<div class="tools" id="zoom"><button id="minus" aria-label="Zoom out" title="Zoom out"></button><button id="plus" aria-label="Zoom in" title="Zoom in"></button><button id="home" aria-label="Reset view" title="Reset view"></button></div>
+</div>
+</main>
+<noscript>Enable JavaScript to explore the model.</noscript>
+<script type="module" src="./cycle.js"></script></body></html>
