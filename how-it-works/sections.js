@@ -66,7 +66,9 @@ function draw(c,t,step,example,small,mini){
    let x=x1+j*d;metal(x-w/2,y-h,w,2*h,d===36?steel:chrome)
   }
   if(openness>.01)for(let i=0;i<2;i++){
-   let f=frac(t*.62+i*.5)
+   // Port geometry is measured from x1, which may be the right-hand end.
+   // Convert the absolute fluid direction into that local axis for both motion and heading.
+   let f=frac(t*.62*dir*j+i*.5)
    arrow(x1+j*(63+f*(len-74)),y,dir>0?0:PI,'#fffffff0',.91)
   }
  }
