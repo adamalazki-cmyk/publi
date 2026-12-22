@@ -17,12 +17,7 @@ const projects=[
     "year": 2027,
     "temp": 75.0,
     "slug": "bath-road-energy-centre",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L4"
-      }
-    ],
+    "references": [],
     "refrigerantClass": "Natural"
   },
   {
@@ -39,15 +34,10 @@ const projects=[
     "manufacturer": "Fenagy",
     "year": 2026,
     "slug": "bradford-energy-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L7"
-      }
-    ],
+    "references": [],
     "temp": 70.0,
     "refrigerantClass": "Natural",
-    "note": "The existing register records this project as under construction. A commissioning update has been reported by the site maintainer and requires source confirmation."
+    "note": "Recorded as under construction. A commissioning update has been reported but awaits source confirmation."
   },
   {
     "name": "Brent Cross Town",
@@ -63,12 +53,7 @@ const projects=[
     "manufacturer": "",
     "year": 2028,
     "slug": "brent-cross-town",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L13"
-      }
-    ],
+    "references": [],
     "refrigerantClass": ""
   },
   {
@@ -85,12 +70,7 @@ const projects=[
     "manufacturer": "GEA",
     "year": 2023,
     "slug": "britvic-london",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L26"
-      }
-    ],
+    "references": [],
     "temp": 92.0,
     "refrigerantClass": "Natural"
   },
@@ -111,10 +91,6 @@ const projects=[
     "slug": "bunhill-2-energy-centre",
     "references": [
       {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L3"
-      },
-      {
         "label": "European Commission Smart Cities Marketplace — Bunhill / 75 °C",
         "url": "https://smart-cities-marketplace.ec.europa.eu/projects-and-sites/projects/celsius/celsius-site-islington"
       },
@@ -123,7 +99,7 @@ const projects=[
         "url": "https://www.gea.com/en/customer-cases/bunhill-2-energy-centre-heats-london-homes-with-gea-heat-pump/"
       }
     ],
-    "note": "The original register lists 80 °C. Published case study reports 75 °C; duty and operating conditions may differ. Confirm before technical use.",
+    "note": "A previously recorded temperature of 80 °C differs from the published case study figure of 75 °C; duty and operating conditions may differ. Confirm before technical use.",
     "refrigerantClass": "Natural"
   },
   {
@@ -143,15 +119,11 @@ const projects=[
     "slug": "castle-park-energy-centre",
     "references": [
       {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L14"
-      },
-      {
         "label": "Goram Homes — Castle Park Energy Centre",
         "url": "https://www.goramhomes.co.uk/developments/castle-park-energy-centre/"
       }
     ],
-    "note": "80 °C flow temperature reported in the original public directory. Refrigerant specificity and other technical attributes require reconciliation with the primary evidence before public launch.",
+    "note": "Recorded flow temperature of 80 °C, refrigerant specificity and other technical attributes require confirmation against primary evidence.",
     "refrigerantClass": "Natural"
   },
   {
@@ -168,12 +140,7 @@ const projects=[
     "manufacturer": "Fenagy",
     "year": 2026,
     "slug": "clapham-park-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L17"
-      }
-    ],
+    "references": [],
     "temp": 70.0,
     "refrigerantClass": "Natural"
   },
@@ -191,12 +158,7 @@ const projects=[
     "manufacturer": "CIAT",
     "year": 2024,
     "slug": "clock-house-farm",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L33"
-      }
-    ],
+    "references": [],
     "temp": 50.0,
     "refrigerantClass": "HFC"
   },
@@ -215,12 +177,7 @@ const projects=[
     "year": 2023,
     "temp": 85.0,
     "slug": "e-on-citigen-london",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L10"
-      }
-    ],
+    "references": [],
     "refrigerantClass": "HFO"
   },
   {
@@ -237,12 +194,7 @@ const projects=[
     "manufacturer": "Aermec",
     "year": 2020,
     "slug": "esb-east-anglia-greenhouse-project",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L34"
-      }
-    ],
+    "references": [],
     "refrigerantClass": "HFC"
   },
   {
@@ -259,12 +211,7 @@ const projects=[
     "manufacturer": "IES Energy",
     "year": 2022,
     "slug": "fenland-glasshouse",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L30"
-      }
-    ],
+    "references": [],
     "temp": 55.0,
     "refrigerantClass": "Natural"
   },
@@ -284,15 +231,11 @@ const projects=[
     "slug": "gateshead-mine-water-scheme",
     "references": [
       {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L6"
-      },
-      {
         "label": "UK Government — mine water heat",
         "url": "https://www.gov.uk/government/collections/mine-water-heat"
       }
     ],
-    "note": "Additional supporting source identified; remaining original fields are not independently verified.",
+    "note": "A supporting source is available; not all technical fields have been independently verified.",
     "temp": 80.0,
     "refrigerantClass": "Natural"
   },
@@ -310,12 +253,7 @@ const projects=[
     "manufacturer": "",
     "year": 2023,
     "slug": "greenwich-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L9"
-      }
-    ],
+    "references": [],
     "refrigerantClass": ""
   },
   {
@@ -332,12 +270,7 @@ const projects=[
     "manufacturer": "Solid Energy",
     "year": 2024,
     "slug": "hebburn-renewable-energy-centre",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L29"
-      }
-    ],
+    "references": [],
     "temp": 85.0,
     "refrigerantClass": "Natural"
   },
@@ -355,12 +288,7 @@ const projects=[
     "manufacturer": "GEA",
     "year": 2025,
     "slug": "heineken-manchester",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L25"
-      }
-    ],
+    "references": [],
     "temp": 90.0,
     "refrigerantClass": "Natural"
   },
@@ -378,12 +306,7 @@ const projects=[
     "manufacturer": "Thermonova",
     "year": 2024,
     "slug": "hillingdon-civic-centre",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L32"
-      }
-    ],
+    "references": [],
     "temp": 68.0,
     "refrigerantClass": "Natural"
   },
@@ -401,12 +324,7 @@ const projects=[
     "manufacturer": "Solid Energy",
     "year": 2024,
     "slug": "hillingdon-sports-and-leisure-centre",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L31"
-      }
-    ],
+    "references": [],
     "temp": 70.0,
     "refrigerantClass": "Natural"
   },
@@ -424,12 +342,7 @@ const projects=[
     "manufacturer": "Solid Energy",
     "year": 2026,
     "slug": "kings-cross",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L28"
-      }
-    ],
+    "references": [],
     "temp": 85.0,
     "refrigerantClass": "Natural"
   },
@@ -447,12 +360,7 @@ const projects=[
     "manufacturer": "",
     "year": 2027,
     "slug": "lancaster-university",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L22"
-      }
-    ],
+    "references": [],
     "refrigerantClass": "Natural"
   },
   {
@@ -469,12 +377,7 @@ const projects=[
     "manufacturer": "Star Refrigeration",
     "year": 2023,
     "slug": "mersey-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L18"
-      }
-    ],
+    "references": [],
     "temp": 80.0,
     "refrigerantClass": "Natural"
   },
@@ -492,12 +395,7 @@ const projects=[
     "manufacturer": "Star Refrigeration",
     "year": 2024,
     "slug": "nestle-halifax",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L27"
-      }
-    ],
+    "references": [],
     "temp": 90.0,
     "refrigerantClass": "Natural"
   },
@@ -515,12 +413,7 @@ const projects=[
     "manufacturer": "",
     "year": 2026,
     "slug": "queen-elizabeth-olympic-park-energy-centre",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L8"
-      }
-    ],
+    "references": [],
     "refrigerantClass": ""
   },
   {
@@ -537,12 +430,7 @@ const projects=[
     "manufacturer": "",
     "year": 2026,
     "slug": "queens-medical-centre-nottingham",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L23"
-      }
-    ],
+    "references": [],
     "temp": 85.0,
     "refrigerantClass": "Natural"
   },
@@ -563,15 +451,11 @@ const projects=[
     "slug": "queens-quay-heat-network",
     "references": [
       {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L2"
-      },
-      {
         "label": "Star Refrigeration — Queens Quay case study / 80 °C",
         "url": "https://www.star-ref.co.uk/news/star-renewable-energy-sponsors-site-visit-to-scotlands-first-large-scale-water-source-heat-pump/"
       }
     ],
-    "note": "Additional supporting source identified; remaining original fields are not independently verified.",
+    "note": "A supporting source is available; not all technical fields have been independently verified.",
     "refrigerantClass": "Natural"
   },
   {
@@ -588,12 +472,7 @@ const projects=[
     "manufacturer": "",
     "year": 2025,
     "slug": "seaham-garden-village-mine-water-scheme",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L5"
-      }
-    ],
+    "references": [],
     "temp": 75.0,
     "refrigerantClass": ""
   },
@@ -611,12 +490,7 @@ const projects=[
     "manufacturer": "GEA",
     "year": 2024,
     "slug": "smartparc-derby",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L24"
-      }
-    ],
+    "references": [],
     "temp": 72.0,
     "refrigerantClass": "Natural"
   },
@@ -634,15 +508,10 @@ const projects=[
     "manufacturer": "",
     "year": 2023,
     "slug": "southwark-consort",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L19"
-      }
-    ],
+    "references": [],
     "temp": 75.0,
     "refrigerantClass": "Other / blend",
-    "note": "Original register labels R515B as HFO; it is recorded here under blends. Technical fields have not been independently verified."
+    "note": "R515B is classified as a blend. Technical fields have not been independently verified."
   },
   {
     "name": "Southwark - Newington Estate",
@@ -658,15 +527,10 @@ const projects=[
     "manufacturer": "",
     "year": 2023,
     "slug": "southwark-newington-estate",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L20"
-      }
-    ],
+    "references": [],
     "temp": 75.0,
     "refrigerantClass": "Other / blend",
-    "note": "Original register labels R515B as HFO; it is recorded here under blends. Technical fields have not been independently verified."
+    "note": "R515B is classified as a blend. Technical fields have not been independently verified."
   },
   {
     "name": "Southwark - Windham Estate",
@@ -682,15 +546,10 @@ const projects=[
     "manufacturer": "",
     "year": 2023,
     "slug": "southwark-windham-estate",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L21"
-      }
-    ],
+    "references": [],
     "temp": 75.0,
     "refrigerantClass": "Other / blend",
-    "note": "Original register labels R515B as HFO; it is recorded here under blends. Technical fields have not been independently verified."
+    "note": "R515B is classified as a blend. Technical fields have not been independently verified."
   },
   {
     "name": "Stirling District Heat Network",
@@ -706,12 +565,7 @@ const projects=[
     "manufacturer": "",
     "year": 2020,
     "slug": "stirling-district-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L11"
-      }
-    ],
+    "references": [],
     "temp": 80.0,
     "refrigerantClass": "HFO"
   },
@@ -729,12 +583,7 @@ const projects=[
     "manufacturer": "GEA",
     "year": 2022,
     "slug": "swaffham-prior-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L12"
-      }
-    ],
+    "references": [],
     "temp": 75.0,
     "refrigerantClass": "Natural"
   },
@@ -752,12 +601,7 @@ const projects=[
     "manufacturer": "Star Refrigeration",
     "year": 2023,
     "slug": "viking-energy-network-jarrow",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L15"
-      }
-    ],
+    "references": [],
     "temp": 80.0,
     "refrigerantClass": "Natural"
   },
@@ -775,12 +619,7 @@ const projects=[
     "manufacturer": "",
     "year": 2026,
     "slug": "worthing-heat-network",
-    "references": [
-      {
-        "label": "Original project register (not independently verified)",
-        "url": "https://github.com/adamalazki-cmyk/publi/blob/8ed7fe5a3f7cb1bf567552fee143eca2669d6554/UK%20Heat%20pump%20Map%20Database.csv#L16"
-      }
-    ],
+    "references": [],
     "refrigerantClass": ""
   },
   {

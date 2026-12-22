@@ -14,7 +14,7 @@ const specs=[
  ["refrigerant","Refrigerant",p=>p.refrigerant||"Not reported"],
  ["manufacturer","Manufacturer",p=>p.manufacturer||"Not reported"],
  ["capacity","Capacity range",capBand,["< 1 MW","1–5 MW","5–10 MW","10+ MW","Not reported"]],
- ["data","Data status",p=>p.provisional?"Provisional addition":"Original directory"]
+ ["data","Data status",p=>p.provisional?"Provisional addition":"Registered project"]
 ];
 const filters={};let query="",view="map",selected=null,visible=projects,legendCollapsed=innerWidth<=850;
 const aliases=p=>({Ammonia:"R717 ammonia",CO2:"R744 carbon dioxide","R-134a":"R134a","Hydrocarbon":"hydrocarbon","R1234ze":"R1234ze HFO"}[p.refrigerant]||"");
@@ -80,7 +80,7 @@ function showProject(p,focusMap){
  if(focusMap&&view!=="map")showView("map");
  if(!selected)detailFocus=document.activeElement;selected=p;const s=$("detail");s.style.setProperty("--status",statusColors[p.status]);
  const row=(name,value)=>'<div class="spec"><span>'+esc(name)+'</span><strong>'+esc(value||"Not reported")+'</strong></div>';
- const provenance=(p.provisional?'<span class="provisional-tag">Provisional research record</span>':'')+'<p class="provenance">'+esc(p.note||"Original directory record; specifications have not been independently verified.")+' Coordinates are approximate, not surveyed plant locations. Snapshot 20 Dec 2026.</p><ul class="reference-list">'+p.references.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
+ const provenance=(p.provisional?'<span class="provisional-tag">Provisional research record</span>':'')+'<p class="provenance">'+esc(p.note||"Project specifications have not been independently verified.")+' Coordinates are approximate, not surveyed plant locations. Snapshot 20 Dec 2026.</p>'+(p.references.length?'<ul class="reference-list">'+p.references.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>':'<p class="provenance">External reference not yet recorded.</p>');
  s.innerHTML='<div class="detail-top"><h2>'+esc(p.name)+'</h2><button class="icon" id="closeDetail" aria-label="Close project details">×</button></div><div class="subline"><span class="status-badge"><i class="dot"></i>'+statusNames[p.status]+'</span><span>'+esc(p.location)+ '</span></div>'+projectPhoto(p)+'<div class="detailmetrics"><div><span>Reported capacity</span><strong>'+(p.mw==null?"—":fmt(p.mw)+" MW")+'</strong></div><div><span>Flow temperature</span><strong>'+(p.temp?p.temp+" °C":"—")+'</strong></div></div><h3>Technical specification</h3>'+row("Heat source",p.source)+row("Application",p.application)+row("Refrigerant",p.refrigerant)+row("Refrigerant class",projectRefClass(p))+row("Manufacturer",p.manufacturer)+'<h3>Project delivery</h3>'+row("Operator",p.operator)+(p.developer?row("Developer / sponsor",p.developer):"")+row(p.status==="O"?"Commissioned":"Planned year",p.year)+'<h3>Data and references</h3>'+provenance+'<div class="detail-actions"><button id="locate">Locate on map</button><button id="share">Copy project link</button></div><a class="crosslink" href="/intelligence/?project='+p.slug+'#directory">View in Industry Intelligence</a>';
  s.classList.remove("hidden");photoFallback(s);$("closeDetail").onclick=closeDetail;$("closeDetail").focus({preventScroll:true});
  $("locate").onclick=()=>{if(view!=="map")showView("map");showProject(p,true)};

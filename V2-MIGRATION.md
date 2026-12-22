@@ -13,3 +13,6 @@ The active data.js register has 46 records (13 provisional), 256.95 MW reported 
 - Record the last working production deployment for rollback. Merge only after explicit approval.
  
 The prototype's internal release notes and hosting configuration are excluded. The original CSV remains unchanged as a source snapshot; maintain data.js and regenerate projects.html for subsequent changes.
+
+## Reference and photo-credit cleanup
+Public project details and CSV exports use external evidence only; the retained legacy CSV is an internal provenance snapshot, not a public citation. Unattributed local images use a neutral, non-linked photo-credit notice. External photo links that pointed only to the old register have been removed; retained external links point to the actual hosted photo. Independent source and image-rights review remains outstanding.
