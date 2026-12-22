@@ -16,3 +16,6 @@ The prototype's internal release notes and hosting configuration are excluded. T
 
 ## Reference and photo-credit cleanup
 Public project details and CSV exports use external evidence only; the retained legacy CSV is an internal provenance snapshot, not a public citation. Unattributed local images use a neutral, non-linked photo-credit notice. External photo links that pointed only to the old register have been removed; retained external links point to the actual hosted photo. Independent source and image-rights review remains outstanding.
+
+## Production release — 22 December 2026
+Adam approved launch. Removed all nine temporary page-level noindex directives and verified matching production canonical URLs and sitemap, static local links, JavaScript syntax, and the shared register. Prior production commit: `8ed7fe5a3f7cb1bf567552fee143eca2669d6554`. Rollback: revert the release merge commit on main or use Vercel’s previous production deployment (do not force-push main). Production DNS and Vercel configuration are unchanged. Existing data and photo-rights caveats remain; the site does not treat records as independently certified.
