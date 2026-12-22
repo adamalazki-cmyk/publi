@@ -26,7 +26,7 @@ const projects=[
     "lat": 53.79521501,
     "lng": -1.765408825,
     "mw": 8,
-    "status": "C",
+    "status": "O",
     "source": "Air Source",
     "application": "District Heating",
     "operator": "1Energy",
@@ -34,10 +34,15 @@ const projects=[
     "manufacturer": "Fenagy",
     "year": 2026,
     "slug": "bradford-energy-network",
-    "references": [],
+    "references": [
+      {
+        "label": "Green Heat Network Fund — Bradford launch, 12 November 2026",
+        "url": "https://tp-heatnetworks.org/ghnf-supported-bradford-heat-network-goes-live/"
+      }
+    ],
     "temp": 70.0,
     "refrigerantClass": "Natural",
-    "note": "Recorded as under construction. A commissioning update has been reported but awaits source confirmation."
+    "note": "Network began operating in November 2026. The launch reference confirms operation. The reported 8 MW rating remains subject to verification."
   },
   {
     "name": "Brent Cross Town",
@@ -610,17 +615,27 @@ const projects=[
     "location": "Worthing",
     "lat": 50.81264717,
     "lng": -0.368170648,
-    "mw": 3,
-    "status": "C",
+    "mw": 1.8,
+    "status": "O",
     "source": "Air Source",
-    "application": "",
+    "application": "District Heating",
     "operator": "Hemiko",
     "refrigerant": "",
     "manufacturer": "",
     "year": 2026,
     "slug": "worthing-heat-network",
-    "references": [],
-    "refrigerantClass": ""
+    "references": [
+      {
+        "label": "Salix Finance — initial heat pump capacity",
+        "url": "https://www.salixfinance.co.uk/insights/case-studies/heat-network-worthing"
+      },
+      {
+        "label": "Salix Finance — network launch, February 2026",
+        "url": "https://www.salixfinance.co.uk/news/worthing-heat-network-launched-marking-major-step-towards-net-zero"
+      }
+    ],
+    "refrigerantClass": "",
+    "note": "Phase one launched in February 2026. The 1.8 MW rating covers the initial air-source heat pump. The earlier 3 MW estimate remains unconfirmed and is excluded from totals."
   },
   {
     "name": "Oxford Energy Network",

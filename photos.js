@@ -1,5 +1,7 @@
 // Use existing local project photographs; original external photographs are links only.
 const photoIndex={
+  "greenwich-heat-network": {"url": "/images/greenwich-centre.webp", "credit": "Matt From London", "source": "https://commons.wikimedia.org/wiki/File:Lenticular_Dazzle_Camouflage_Greenwich_Peninsula_Low_Carbon_Energy_Centre_2025-04-09.jpg", "alt": "Greenwich Peninsula energy centre and patterned flue tower, 2025", "cc": true},
+  "queen-elizabeth-olympic-park-energy-centre": {"url": "/images/olympic-centre.webp", "credit": "John Lord", "source": "https://commons.wikimedia.org/wiki/File:Olympic_Park_Energy_Centre_(6867617070).jpg", "alt": "Olympic Park energy centre and chimney beside the stadium, 2012", "cc": true},
   "queens-quay-heat-network": {
     "url": "/images/queens-quay-heat-network.jpg",
     "credit": "Photo credit not recorded"
@@ -115,8 +117,8 @@ function projectPhoto(p){
  const item=photoIndex[p.slug],external=externalPhotoLinks[p.slug];
  if(item){
   const credit=escapePhoto(item.credit||"");
-  const caption=credit?'<figcaption>'+(item.source?'<a href="'+escapePhoto(item.source)+'" target="_blank" rel="noopener">'+credit+'</a>':credit)+'</figcaption>':'';
-  return '<figure class="project-photo"><img src="'+escapePhoto(item.url)+'" alt="'+escapePhoto(p.name)+' — project photograph" loading="eager" referrerpolicy="no-referrer">'+caption+'</figure>';
+  const caption=item.cc?'<figcaption>'+escapePhoto(item.alt)+' · <a href="'+escapePhoto(item.source)+'" target="_blank" rel="noopener">'+credit+'</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a> · resized, WebP</figcaption>':credit?'<figcaption>'+(item.source?'<a href="'+escapePhoto(item.source)+'" target="_blank" rel="noopener">'+credit+'</a>':credit)+'</figcaption>':'';
+  return '<figure class="project-photo"><img src="'+escapePhoto(item.url)+'" alt="'+escapePhoto(item.alt||p.name+' — project photograph')+'" loading="eager" referrerpolicy="no-referrer">'+caption+'</figure>';
  }
  if(external)return '<p class="photo-unavailable"><a target="_blank" rel="noopener" href="'+escapePhoto(external.url)+'">'+escapePhoto(external.credit)+'</a> · external link.</p>';
  return '<p class="photo-unavailable">No project photograph available.</p>';
