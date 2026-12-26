@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
-  <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#4cc9f0"/>
-      <stop offset="100%" style="stop-color:#8b7cf6"/>
-    </linearGradient>
-  </defs>
-  <rect width="100" height="100" rx="18" fill="#121212"/>
-  <rect x="0" y="0" width="100" height="4" rx="2" fill="url(#grad)"/>
-  <text x="50" y="68" font-family="Arial" font-weight="700" font-size="44" fill="url(#grad)" text-anchor="middle" dominant-baseline="middle">HP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <title>UK Heat Pump Map</title>
+  <rect width="192" height="192" rx="38" fill="#020205"/>
+  <path fill="#42c5eb" d="M42 87H84V105H42Z"/>
+  <path fill="#42c5eb" d="M24 56H44V136H24Z M72 56H92V136H72Z"/>
+  <path fill="#f59e0b" fill-rule="evenodd" d="M106 56H139C180 56 180 110 139 110H126V136H106Z M126 72V94H138C154 94 154 72 138 72Z"/>
 </svg>
