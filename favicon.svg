@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
   <title>UK Heat Pump Map</title>
   <rect width="192" height="192" rx="38" fill="#020205"/>
-  <path fill="#9a87ff" d="M42 87H84V105H42Z"/>
+  <path fill="#42c5eb" d="M42 87H84V105H42Z"/>
   <path fill="#42c5eb" d="M24 56H44V136H24Z M72 56H92V136H72Z"/>
   <path fill="#f59e0b" fill-rule="evenodd" d="M106 56H139C180 56 180 110 139 110H126V136H106Z M126 72V94H138C154 94 154 72 138 72Z"/>
 </svg>
